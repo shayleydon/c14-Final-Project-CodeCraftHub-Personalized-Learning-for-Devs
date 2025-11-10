@@ -1,0 +1,12 @@
+ 2051  cd user-management-service/
+ 2052  npm i
+ 2053  npm install
+ 2054  node -v
+ 2055  npm -v
+ 2056  nvm -v
+ 2057  nvm
+ 2058  nvm ls
+ 2059  nvm install --lts 
+ 2060  nvm use --lts 
+ 2061  npm i
+ 2063  history
